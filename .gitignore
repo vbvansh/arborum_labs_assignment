@@ -10,3 +10,4 @@ venv/
 .DS_Store
 Thumbs.db
 data_lake/bronze/iex_area_volume/*.html
+data_lake/bronze/boundaries/*.geojson
