@@ -11,3 +11,7 @@ venv/
 Thumbs.db
 data_lake/bronze/iex_area_volume/*.html
 data_lake/bronze/boundaries/*.geojson
+data_lake/bronze/weather_reanalysis/*.json
+data_lake/bronze/weather_forecasts/*.json
+data_lake/silver/datalake.db
+data_lake/silver/silver_iex_dam_area_volume.csv

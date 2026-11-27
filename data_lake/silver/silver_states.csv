@@ -1,0 +1,4 @@
+state_shape_id,state_name,area_sq_km,boundary_source,boundary_year,boundary_updated_at,bronze_asset_id
+93758946B63796386372252,Sikkim,6858.84,DataMeet India community,2011,Mon Nov 11 12:52:47 2024,geoboundaries:ind_adm1_geojson:v1
+93758946B87104714057868,Tamil Nadu,131652.53,DataMeet India community,2011,Mon Nov 11 12:52:47 2024,geoboundaries:ind_adm1_geojson:v1
+93758946B23411113809708,Maharashtra,297651.15,DataMeet India community,2011,Mon Nov 11 12:52:47 2024,geoboundaries:ind_adm1_geojson:v1

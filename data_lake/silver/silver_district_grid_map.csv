@@ -1,0 +1,1312 @@
+district_id,district_name,state_name,cell_id,grid_lat,grid_lon,weight,assignment_method
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.25_74.75,18.25,74.75,0.001726,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.25_75.00,18.25,75.0,0.000494,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.50_74.50,18.5,74.5,0.007138,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.50_74.75,18.5,74.75,0.034376,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.50_75.00,18.5,75.0,0.036519,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.50_75.25,18.5,75.25,0.016318,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.50_75.50,18.5,75.5,0.004686,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.75_74.25,18.75,74.25,0.001447,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.75_74.50,18.75,74.5,0.032925,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.75_74.75,18.75,74.75,0.042809,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.75_75.00,18.75,75.0,0.027591,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.75_75.25,18.75,75.25,0.019241,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,18.75_75.50,18.75,75.5,0.017194,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.00_74.25,19.0,74.25,0.024963,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.00_74.50,19.0,74.5,0.042714,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.00_74.75,19.0,74.75,0.040812,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.00_75.00,19.0,75.0,0.009805,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.00_75.25,19.0,75.25,0.012492,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.00_75.50,19.0,75.5,0.002693,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.25_73.75,19.25,73.75,0.00024,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.25_74.00,19.25,74.0,0.011378,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.25_74.25,19.25,74.25,0.033491,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.25_74.50,19.25,74.5,0.04262,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.25_74.75,19.25,74.75,0.04262,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.25_75.00,19.25,75.0,0.042594,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.25_75.25,19.25,75.25,0.042255,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.25_75.50,19.25,75.5,0.017672,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.50_73.50,19.5,73.5,1.1e-05,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.50_73.75,19.5,73.75,0.030237,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.50_74.00,19.5,74.0,0.042519,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.50_74.25,19.5,74.25,0.042527,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.50_74.50,19.5,74.5,0.042527,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.50_74.75,19.5,74.75,0.042527,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.50_75.00,19.5,75.0,0.041408,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.50_75.25,19.5,75.25,0.026791,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.50_75.50,19.5,75.5,0.003416,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.75_73.75,19.75,73.75,0.005498,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.75_74.00,19.75,74.0,0.008761,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.75_74.25,19.75,74.25,0.021617,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.75_74.50,19.75,74.5,0.041267,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.75_74.75,19.75,74.75,0.016288,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,19.75_75.00,19.75,75.0,0.001664,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,20.00_74.25,20.0,74.25,0.006207,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,20.00_74.50,20.0,74.5,0.016145,area_weighted_grid_cells
+76128533B47816398970283,Ahmadnagar,Maharashtra,20.00_74.75,20.0,74.75,0.001774,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,20.25_76.75,20.25,76.75,0.023153,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,20.25_77.00,20.25,77.0,0.006288,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,20.50_76.75,20.5,76.75,0.070944,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,20.50_77.00,20.5,77.0,0.117784,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,20.50_77.25,20.5,77.25,0.096203,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,20.50_77.50,20.5,77.5,0.006745,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,20.75_76.75,20.75,76.75,0.065384,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,20.75_77.00,20.75,77.0,0.133096,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,20.75_77.25,20.75,77.25,0.122421,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,20.75_77.50,20.75,77.5,0.080613,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,21.00_76.75,21.0,76.75,0.055169,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,21.00_77.00,21.0,77.0,0.132817,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,21.00_77.25,21.0,77.25,0.016723,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,21.00_77.50,21.0,77.5,0.000176,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,21.25_76.75,21.25,76.75,0.013444,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,21.25_77.00,21.25,77.0,0.048342,area_weighted_grid_cells
+76128533B12380735325851,Akola,Maharashtra,21.25_77.25,21.25,77.25,0.010698,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,20.50_77.75,20.5,77.75,0.012263,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,20.50_78.00,20.5,78.0,0.003421,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,20.75_77.25,20.75,77.25,0.00474,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,20.75_77.50,20.75,77.5,0.008573,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,20.75_77.75,20.75,77.75,0.057204,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,20.75_78.00,20.75,78.0,0.055614,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,20.75_78.25,20.75,78.25,0.031861,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.00_77.25,21.0,77.25,0.051556,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.00_77.50,21.0,77.5,0.058911,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.00_77.75,21.0,77.75,0.058983,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.00_78.00,21.0,78.0,0.058983,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.00_78.25,21.0,78.25,0.009139,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.25_76.75,21.25,76.75,0.029943,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.25_77.00,21.25,77.0,0.037392,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.25_77.25,21.25,77.25,0.05411,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.25_77.50,21.25,77.5,0.058502,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.25_77.75,21.25,77.75,0.058404,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.25_78.00,21.25,78.0,0.050388,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.25_78.25,21.25,78.25,0.00694,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.50_76.75,21.5,76.75,0.022932,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.50_77.00,21.5,77.0,0.057756,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.50_77.25,21.5,77.25,0.05874,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.50_77.50,21.5,77.5,0.030701,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.50_77.75,21.5,77.75,0.003081,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.50_78.00,21.5,78.0,0.009342,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.50_78.25,21.5,78.25,0.04151,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.50_78.50,21.5,78.5,0.012152,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.75_77.00,21.75,77.0,0.01163,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.75_77.25,21.75,77.25,0.024435,area_weighted_grid_cells
+76128533B63815467309300,Amravati,Maharashtra,21.75_77.50,21.75,77.5,0.020795,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,19.50_75.00,19.5,75.0,0.001868,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,19.50_75.25,19.5,75.25,0.026357,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,19.50_75.50,19.5,75.5,0.060363,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,19.50_75.75,19.5,75.75,0.003428,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,19.75_74.50,19.75,74.5,0.002003,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,19.75_74.75,19.75,74.75,0.043589,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,19.75_75.00,19.75,75.0,0.068048,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,19.75_75.25,19.75,75.25,0.070825,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,19.75_75.50,19.75,75.5,0.069993,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,19.75_75.75,19.75,75.75,0.003413,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.00_74.75,20.0,74.75,0.05128,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.00_75.00,20.0,75.0,0.070673,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.00_75.25,20.0,75.25,0.070673,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.00_75.50,20.0,75.5,0.067609,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.00_75.75,20.0,75.75,0.003732,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.25_74.75,20.25,74.75,0.015072,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.25_75.00,20.25,75.0,0.045863,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.25_75.25,20.25,75.25,0.070517,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.25_75.50,20.25,75.5,0.070522,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.25_75.75,20.25,75.75,0.018204,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.50_75.00,20.5,75.0,0.000573,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.50_75.25,20.5,75.25,0.043197,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.50_75.50,20.5,75.5,0.05453,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.50_75.75,20.5,75.75,0.058218,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.50_76.00,20.5,76.0,0.006049,area_weighted_grid_cells
+76128533B39329594544563,Aurangabad,Maharashtra,20.75_75.75,20.75,75.75,0.003401,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,20.75_79.50,20.75,79.5,0.037677,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,20.75_79.75,20.75,79.75,0.133221,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,20.75_80.00,20.75,80.0,0.059249,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,21.00_79.50,21.0,79.5,0.015688,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,21.00_79.75,21.0,79.75,0.165623,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,21.00_80.00,21.0,80.0,0.119093,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,21.25_79.50,21.25,79.5,0.053239,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,21.25_79.75,21.25,79.75,0.152667,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,21.25_80.00,21.25,80.0,0.057881,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,21.50_79.50,21.5,79.5,0.065437,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,21.50_79.75,21.5,79.75,0.130311,area_weighted_grid_cells
+76128533B14243635342908,Bhandara,Maharashtra,21.50_80.00,21.5,80.0,0.009915,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.50_76.00,18.5,76.0,0.005836,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.50_76.25,18.5,76.25,0.014636,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.50_76.50,18.5,76.5,0.002204,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.75_75.00,18.75,75.0,0.024626,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.75_75.25,18.75,75.25,0.03803,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.75_75.50,18.75,75.5,0.035762,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.75_75.75,18.75,75.75,0.056888,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.75_76.00,18.75,76.0,0.067217,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.75_76.25,18.75,76.25,0.06908,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.75_76.50,18.75,76.5,0.065126,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,18.75_76.75,18.75,76.75,0.013992,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.00_74.75,19.0,74.75,0.003049,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.00_75.00,19.0,75.0,0.053146,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.00_75.25,19.0,75.25,0.048766,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.00_75.50,19.0,75.5,0.064646,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.00_75.75,19.0,75.75,0.068927,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.00_76.00,19.0,76.0,0.068927,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.00_76.25,19.0,76.25,0.06804,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.00_76.50,19.0,76.5,0.030681,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.25_75.00,19.25,75.0,4.1e-05,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.25_75.25,19.25,75.25,0.000589,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.25_75.50,19.25,75.5,0.040155,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.25_75.75,19.25,75.75,0.066922,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.25_76.00,19.25,76.0,0.051511,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.25_76.25,19.25,76.25,0.036151,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.25_76.50,19.25,76.5,8.2e-05,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.50_75.50,19.5,75.5,0.003001,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.50_75.75,19.5,75.75,0.001416,area_weighted_grid_cells
+76128533B5215906594478,Bid,Maharashtra,19.50_76.00,19.5,76.0,0.000553,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,19.75_76.00,19.75,76.0,0.000578,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,19.75_76.25,19.75,76.25,0.00267,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,19.75_76.50,19.75,76.5,0.003637,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,19.75_76.75,19.75,76.75,0.000365,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.00_76.00,20.0,76.0,0.024207,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.00_76.25,20.0,76.25,0.072902,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.00_76.50,20.0,76.5,0.067521,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.00_76.75,20.0,76.75,0.007016,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.25_76.00,20.25,76.0,0.012446,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.25_76.25,20.25,76.25,0.068495,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.25_76.50,20.25,76.5,0.074178,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.25_76.75,20.25,76.75,0.043683,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.50_76.00,20.5,76.0,0.042324,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.50_76.25,20.5,76.25,0.074021,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.50_76.50,20.5,76.5,0.074021,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.50_76.75,20.5,76.75,0.034737,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.75_76.00,20.75,76.0,0.028272,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.75_76.25,20.75,76.25,0.073865,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.75_76.50,20.75,76.5,0.073865,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,20.75_76.75,20.75,76.75,0.037578,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,21.00_76.00,21.0,76.0,0.00276,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,21.00_76.25,21.0,76.25,0.032587,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,21.00_76.50,21.0,76.5,0.0691,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,21.00_76.75,21.0,76.75,0.043115,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,21.25_76.50,21.25,76.5,0.012295,area_weighted_grid_cells
+76128533B70021405538438,Buldana,Maharashtra,21.25_76.75,21.25,76.75,0.023763,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,19.50_79.00,19.5,79.0,0.013113,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,19.50_79.25,19.5,79.25,0.021606,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,19.50_79.50,19.5,79.5,0.024607,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,19.50_79.75,19.5,79.75,0.006336,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,19.75_78.75,19.75,78.75,0.001494,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,19.75_79.00,19.75,79.0,0.039987,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,19.75_79.25,19.75,79.25,0.064052,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,19.75_79.50,19.75,79.5,0.064225,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,19.75_79.75,19.75,79.75,0.037464,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.00_79.00,20.0,79.0,0.010397,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.00_79.25,20.0,79.25,0.063527,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.00_79.50,20.0,79.5,0.064087,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.00_79.75,20.0,79.75,0.050701,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.00_80.00,20.0,80.0,0.015399,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.25_78.75,20.25,78.75,0.007148,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.25_79.00,20.25,79.0,0.053595,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.25_79.25,20.25,79.25,0.06395,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.25_79.50,20.25,79.5,0.06395,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.25_79.75,20.25,79.75,0.06395,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.25_80.00,20.25,80.0,0.021008,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.50_78.75,20.5,78.75,0.00212,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.50_79.00,20.5,79.0,0.019399,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.50_79.25,20.5,79.25,0.047695,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.50_79.50,20.5,79.5,0.063814,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.50_79.75,20.5,79.75,0.063814,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.50_80.00,20.5,80.0,0.018154,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.75_79.25,20.75,79.25,0.001221,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.75_79.50,20.75,79.5,0.015225,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.75_79.75,20.75,79.75,0.014528,area_weighted_grid_cells
+76128533B31342633028465,Chandrapur,Maharashtra,20.75_80.00,20.75,80.0,0.003433,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,20.75_74.00,20.75,74.0,0.009561,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,20.75_74.25,20.75,74.25,0.008605,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,20.75_74.50,20.75,74.5,0.022274,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,20.75_74.75,20.75,74.75,0.078305,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,20.75_75.00,20.75,75.0,0.033739,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.00_73.75,21.0,73.75,0.001188,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.00_74.00,21.0,74.0,0.081202,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.00_74.25,21.0,74.25,0.100198,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.00_74.50,21.0,74.5,0.100198,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.00_74.75,21.0,74.75,0.099601,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.00_75.00,21.0,75.0,0.015287,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.25_74.00,21.25,74.0,0.007502,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.25_74.25,21.25,74.25,0.043537,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.25_74.50,21.25,74.5,0.077678,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.25_74.75,21.25,74.75,0.09999,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.25_75.00,21.25,75.0,0.070428,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.25_75.25,21.25,75.25,0.001637,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.50_74.50,21.5,74.5,0.008291,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.50_74.75,21.5,74.75,0.057586,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.50_75.00,21.5,75.0,0.078189,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.50_75.25,21.5,75.25,0.004608,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.75_74.75,21.75,74.75,0.000193,area_weighted_grid_cells
+76128533B25344721013980,Dhule,Maharashtra,21.75_75.00,21.75,75.0,0.000204,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,18.75_80.00,18.75,80.0,0.020263,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,18.75_80.25,18.75,80.25,0.025672,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.00_79.75,19.0,79.75,0.000557,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.00_80.00,19.0,80.0,0.041086,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.00_80.25,19.0,80.25,0.035472,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.25_80.00,19.25,80.0,0.036743,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.25_80.25,19.25,80.25,0.049093,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.25_80.50,19.25,80.5,0.012233,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.25_80.75,19.25,80.75,0.010593,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.50_79.75,19.5,79.75,0.004909,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.50_80.00,19.5,80.0,0.042017,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.50_80.25,19.5,80.25,0.05031,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.50_80.50,19.5,80.5,0.049571,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.50_80.75,19.5,80.75,0.039687,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.50_81.00,19.5,81.0,0.001139,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.75_79.75,19.75,79.75,0.020892,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.75_80.00,19.75,80.0,0.050201,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.75_80.25,19.75,80.25,0.050201,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.75_80.50,19.75,80.5,0.038473,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,19.75_80.75,19.75,80.75,0.003262,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.00_79.75,20.0,79.75,0.010293,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.00_80.00,20.0,80.0,0.038056,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.00_80.25,20.0,80.25,0.050093,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.00_80.50,20.0,80.5,0.029061,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.25_80.00,20.25,80.0,0.033565,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.25_80.25,20.25,80.25,0.049986,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.25_80.50,20.25,80.5,0.022299,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.50_80.00,20.5,80.0,0.03569,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.50_80.25,20.5,80.25,0.04988,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.50_80.50,20.5,80.5,0.045019,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.50_80.75,20.5,80.75,1.9e-05,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.75_80.00,20.75,80.0,0.009228,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.75_80.25,20.75,80.25,0.016826,area_weighted_grid_cells
+76128533B36958871695926,Gadchiroli,Maharashtra,20.75_80.50,20.75,80.5,0.02761,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,20.75_80.00,20.75,80.0,0.058192,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,20.75_80.25,20.75,80.25,0.092704,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,20.75_80.50,20.75,80.5,0.021865,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.00_80.00,21.0,80.0,0.043121,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.00_80.25,21.0,80.25,0.139754,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.00_80.50,21.0,80.5,0.054064,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.25_79.75,21.25,79.75,0.015589,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.25_80.00,21.25,80.0,0.092499,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.25_80.25,21.25,80.25,0.139464,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.25_80.50,21.25,80.5,0.104887,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.25_80.75,21.25,80.75,0.006536,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.50_79.75,21.5,79.75,0.003982,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.50_80.00,21.5,80.0,0.091138,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.50_80.25,21.5,80.25,0.123356,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.50_80.50,21.5,80.5,0.012302,area_weighted_grid_cells
+76128533B76286653784168,Gondiya,Maharashtra,21.75_80.25,21.75,80.25,0.000546,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.25_77.00,19.25,77.0,0.043754,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.25_77.25,19.25,77.25,0.050159,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.25_77.50,19.25,77.5,0.002255,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.50_76.75,19.5,76.75,0.001171,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.50_77.00,19.5,77.0,0.140186,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.50_77.25,19.5,77.25,0.155362,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.50_77.50,19.5,77.5,0.0567,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.75_76.50,19.75,76.5,0.007867,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.75_76.75,19.75,76.75,0.08945,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.75_77.00,19.75,77.0,0.153968,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.75_77.25,19.75,77.25,0.15225,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,19.75_77.50,19.75,77.5,0.025542,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,20.00_76.75,20.0,76.75,0.01923,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,20.00_77.00,20.0,77.0,0.06699,area_weighted_grid_cells
+76128533B86424887513424,Hingoli,Maharashtra,20.00_77.25,20.0,77.25,0.035115,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.25_74.75,20.25,74.75,0.001337,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.25_75.00,20.25,75.0,0.016208,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.25_75.25,20.25,75.25,4e-06,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.50_74.75,20.5,74.75,0.017321,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.50_75.00,20.5,75.0,0.061302,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.50_75.25,20.5,75.25,0.023867,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.50_75.50,20.5,75.5,0.013914,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.50_75.75,20.5,75.75,0.000518,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.50_76.00,20.5,76.0,0.002724,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.75_74.75,20.75,74.75,0.000649,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.75_75.00,20.75,75.0,0.040868,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.75_75.25,20.75,75.25,0.061676,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.75_75.50,20.75,75.5,0.061676,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.75_75.75,20.75,75.75,0.058617,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,20.75_76.00,20.75,76.0,0.037478,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.00_74.75,21.0,74.75,0.000366,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.00_75.00,21.0,75.0,0.052213,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.00_75.25,21.0,75.25,0.061547,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.00_75.50,21.0,75.5,0.061547,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.00_75.75,21.0,75.75,0.061547,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.00_76.00,21.0,76.0,0.059242,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.00_76.25,21.0,76.25,0.025348,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.00_76.50,21.0,76.5,0.001633,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.25_75.00,21.25,75.0,0.018159,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.25_75.25,21.25,75.25,0.060413,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.25_75.50,21.25,75.5,0.061394,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.25_75.75,21.25,75.75,0.061419,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.25_76.00,21.25,76.0,0.059289,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.25_76.25,21.25,76.25,0.004413,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.50_75.25,21.5,75.25,0.006432,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.50_75.50,21.5,75.5,0.002861,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.50_75.75,21.5,75.75,0.002343,area_weighted_grid_cells
+76128533B40156838070,Jalgaon,Maharashtra,21.50_76.00,21.5,76.0,0.001678,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.25_75.50,19.25,75.5,2e-06,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.25_75.75,19.25,75.75,0.002495,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.25_76.00,19.25,76.0,0.023679,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.25_76.25,19.25,76.25,0.015749,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.50_75.50,19.5,75.5,0.002424,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.50_75.75,19.5,75.75,0.087463,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.50_76.00,19.5,76.0,0.09351,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.50_76.25,19.5,76.25,0.083393,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.50_76.50,19.5,76.5,0.009359,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.75_75.50,19.75,75.5,0.001104,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.75_75.75,19.75,75.75,0.089413,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.75_76.00,19.75,76.0,0.093212,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.75_76.25,19.75,76.25,0.090804,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,19.75_76.50,19.75,76.5,0.042958,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.00_75.50,20.0,75.5,0.004063,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.00_75.75,20.0,75.75,0.088788,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.00_76.00,20.0,76.0,0.063191,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.00_76.25,20.0,76.25,0.001809,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.00_76.50,20.0,76.5,0.008003,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.25_75.75,20.25,75.75,0.069392,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.25_76.00,20.25,76.0,0.077844,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.25_76.25,20.25,76.25,0.007167,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.50_75.75,20.5,75.75,0.015352,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.50_76.00,20.5,76.0,0.028023,area_weighted_grid_cells
+76128533B55603381222870,Jalna,Maharashtra,20.75_76.00,20.75,76.0,0.000803,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,15.75_74.00,15.75,74.0,0.005154,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,15.75_74.25,15.75,74.25,0.037182,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,15.75_74.50,15.75,74.5,0.000811,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.00_73.75,16.0,73.75,0.00131,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.00_74.00,16.0,74.0,0.034495,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.00_74.25,16.0,74.25,0.09616,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.00_74.50,16.0,74.5,0.019117,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.25_73.75,16.25,73.75,0.003184,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.25_74.00,16.25,74.0,0.084728,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.25_74.25,16.25,74.25,0.090026,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.25_74.50,16.25,74.5,0.025322,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.50_73.75,16.5,73.75,0.008085,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.50_74.00,16.5,74.0,0.095499,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.50_74.25,16.5,74.25,0.079455,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.50_74.50,16.5,74.5,0.012657,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.50_74.75,16.5,74.75,0.002193,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.75_73.75,16.75,73.75,0.026703,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.75_74.00,16.75,74.0,0.095942,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.75_74.25,16.75,74.25,0.095457,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.75_74.50,16.75,74.5,0.080215,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,16.75_74.75,16.75,74.75,0.011748,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,17.00_73.75,17.0,73.75,0.031126,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,17.00_74.00,17.0,74.0,0.046651,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,17.00_74.25,17.0,74.25,0.006782,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,17.00_74.50,17.0,74.5,0.000122,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,17.25_73.75,17.25,73.75,0.009835,area_weighted_grid_cells
+76128533B66719908763317,Kolhapur,Maharashtra,17.25_74.00,17.25,74.0,4.3e-05,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,17.75_76.75,17.75,76.75,5.4e-05,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.00_76.25,18.0,76.25,0.004749,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.00_76.50,18.0,76.5,0.036525,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.00_76.75,18.0,76.75,0.082572,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.00_77.00,18.0,77.0,0.020587,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.25_76.25,18.25,76.25,0.03209,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.25_76.50,18.25,76.5,0.101173,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.25_76.75,18.25,76.75,0.101173,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.25_77.00,18.25,77.0,0.08627,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.25_77.25,18.25,77.25,0.018217,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.50_76.25,18.5,76.25,0.037456,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.50_76.50,18.5,76.5,0.097733,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.50_76.75,18.5,76.75,0.100946,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.50_77.00,18.5,77.0,0.100946,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.50_77.25,18.5,77.25,0.056923,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.75_76.50,18.75,76.5,0.005598,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.75_76.75,18.75,76.75,0.04771,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.75_77.00,18.75,77.0,0.062105,area_weighted_grid_cells
+76128533B98050240849249,Latur,Maharashtra,18.75_77.25,18.75,77.25,0.00717,area_weighted_grid_cells
+76128533B16442413169750,Mumbai,Maharashtra,19.00_73.00,19.0,73.0,1.0,polygon_cell_overlap_no_center
+76128533B67326016655833,Mumbai Suburban,Maharashtra,19.00_73.00,19.0,73.0,0.33306,polygon_cell_overlap_no_center
+76128533B67326016655833,Mumbai Suburban,Maharashtra,19.25_72.75,19.25,72.75,0.365069,polygon_cell_overlap_no_center
+76128533B67326016655833,Mumbai Suburban,Maharashtra,19.25_73.00,19.25,73.0,0.301871,polygon_cell_overlap_no_center
+76128533B3026318797185,Nagpur,Maharashtra,20.50_79.25,20.5,79.25,0.00623,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,20.75_78.75,20.75,78.75,0.000485,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,20.75_79.00,20.75,79.0,0.034036,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,20.75_79.25,20.75,79.25,0.069279,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,20.75_79.50,20.75,79.5,0.039412,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.00_78.50,21.0,78.5,0.002094,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.00_78.75,21.0,78.75,0.049375,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.00_79.00,21.0,79.0,0.072529,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.00_79.25,21.0,79.25,0.072529,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.00_79.50,21.0,79.5,0.065923,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.00_79.75,21.0,79.75,0.002785,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.25_78.25,21.25,78.25,0.011366,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.25_78.50,21.25,78.5,0.05534,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.25_78.75,21.25,78.75,0.072379,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.25_79.00,21.25,79.0,0.072379,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.25_79.25,21.25,79.25,0.072379,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.25_79.50,21.25,79.5,0.04996,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.50_78.25,21.5,78.25,0.000421,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.50_78.50,21.5,78.5,0.029113,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.50_78.75,21.5,78.75,0.03116,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.50_79.00,21.5,79.0,0.059809,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.50_79.25,21.5,79.25,0.07223,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.50_79.50,21.5,79.5,0.035367,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.75_79.00,21.75,79.0,9e-06,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.75_79.25,21.75,79.25,0.015075,area_weighted_grid_cells
+76128533B3026318797185,Nagpur,Maharashtra,21.75_79.50,21.75,79.5,0.008335,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,18.25_77.25,18.25,77.25,0.000236,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,18.25_77.50,18.25,77.5,0.015101,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,18.50_77.25,18.5,77.25,0.021495,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,18.50_77.50,18.5,77.5,0.058413,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,18.50_77.75,18.5,77.75,0.010454,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,18.75_77.00,18.75,77.0,0.019726,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,18.75_77.25,18.75,77.25,0.064006,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,18.75_77.50,18.75,77.5,0.068912,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,18.75_77.75,18.75,77.75,0.050909,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,18.75_78.00,18.75,78.0,0.003081,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.00_77.00,19.0,77.0,0.023073,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.00_77.25,19.0,77.25,0.066643,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.00_77.50,19.0,77.5,0.068759,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.00_77.75,19.0,77.75,0.052957,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.00_78.00,19.0,78.0,0.000744,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.25_77.25,19.25,77.25,0.03882,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.25_77.50,19.25,77.5,0.067614,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.25_77.75,19.25,77.75,0.06554,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.25_78.00,19.25,78.0,0.022805,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.25_78.25,19.25,78.25,0.00991,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.50_77.50,19.5,77.5,0.04347,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.50_77.75,19.5,77.75,0.03345,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.50_78.00,19.5,78.0,0.032513,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.50_78.25,19.5,78.25,0.037387,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.75_77.50,19.75,77.5,0.006432,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.75_77.75,19.75,77.75,0.0013,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.75_78.00,19.75,78.0,0.047992,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,19.75_78.25,19.75,78.25,0.053831,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,20.00_78.00,20.0,78.0,0.007976,area_weighted_grid_cells
+76128533B63783580004876,Nanded,Maharashtra,20.00_78.25,20.0,78.25,0.006454,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.00_73.50,21.0,73.5,2.9e-05,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.00_73.75,21.0,73.75,0.024304,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.00_74.00,21.0,74.0,0.016156,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.25_73.50,21.25,73.5,0.001463,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.25_73.75,21.25,73.75,0.026435,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.25_74.00,21.25,74.0,0.098696,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.25_74.25,21.25,74.25,0.068829,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.25_74.50,21.25,74.5,0.027203,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.50_73.75,21.5,73.75,0.012106,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.50_74.00,21.5,74.0,0.061209,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.50_74.25,21.5,74.25,0.090501,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.50_74.50,21.5,74.5,0.111552,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.50_74.75,21.5,74.75,0.049006,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.75_73.75,21.75,73.75,0.011392,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.75_74.00,21.75,74.0,0.116767,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.75_74.25,21.75,74.25,0.121412,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.75_74.50,21.75,74.5,0.079527,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,21.75_74.75,21.75,74.75,0.003236,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,22.00_74.00,22.0,74.0,0.013533,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,22.00_74.25,22.0,74.25,0.035972,area_weighted_grid_cells
+76128533B61304308285665,Nandurbar,Maharashtra,22.00_74.50,22.0,74.5,0.030674,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,19.50_73.50,19.5,73.5,0.00104,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,19.50_73.75,19.5,73.75,0.00223,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,19.75_73.50,19.75,73.5,0.025769,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,19.75_73.75,19.75,73.75,0.04068,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,19.75_74.00,19.75,74.0,0.037121,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,19.75_74.25,19.75,74.25,0.022922,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,19.75_74.50,19.75,74.5,9e-06,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.00_73.25,20.0,73.25,0.006443,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.00_73.50,20.0,73.5,0.040341,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.00_73.75,20.0,73.75,0.046624,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.00_74.00,20.0,74.0,0.046624,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.00_74.25,20.0,74.25,0.03979,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.00_74.50,20.0,74.5,0.028847,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.00_74.75,20.0,74.75,0.010861,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.25_73.25,20.25,73.25,0.005645,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.25_73.50,20.25,73.5,0.040914,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.25_73.75,20.25,73.75,0.046524,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.25_74.00,20.25,74.0,0.046524,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.25_74.25,20.25,74.25,0.046524,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.25_74.50,20.25,74.5,0.046524,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.25_74.75,20.25,74.75,0.035599,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.25_75.00,20.25,75.0,0.004182,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.50_73.50,20.5,73.5,0.033394,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.50_73.75,20.5,73.75,0.039968,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.50_74.00,20.5,74.0,0.046426,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.50_74.25,20.5,74.25,0.046426,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.50_74.50,20.5,74.5,0.046426,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.50_74.75,20.5,74.75,0.033458,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.75_73.50,20.75,73.5,0.006348,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.75_73.75,20.75,73.75,0.002404,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.75_74.00,20.75,74.0,0.035338,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.75_74.25,20.75,74.25,0.042358,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.75_74.50,20.75,74.5,0.036051,area_weighted_grid_cells
+76128533B50056157736049,Nashik,Maharashtra,20.75_74.75,20.75,74.75,0.009667,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,17.75_75.75,17.75,75.75,0.000494,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,17.75_76.00,17.75,76.0,0.026751,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,17.75_76.25,17.75,76.25,0.064633,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,17.75_76.50,17.75,76.5,0.067496,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,17.75_76.75,17.75,76.75,0.030764,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.00_75.75,18.0,75.75,0.005987,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.00_76.00,18.0,76.0,0.072202,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.00_76.25,18.0,76.25,0.092237,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.00_76.50,18.0,76.5,0.061979,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.00_76.75,18.0,76.75,0.014875,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.25_75.25,18.25,75.25,0.000315,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.25_75.50,18.25,75.5,0.062473,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.25_75.75,18.25,75.75,0.008668,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.25_76.00,18.25,76.0,0.075246,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.25_76.25,18.25,76.25,0.065995,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.50_75.25,18.5,75.25,0.017354,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.50_75.50,18.5,75.5,0.086195,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.50_75.75,18.5,75.75,0.090204,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.50_76.00,18.5,76.0,0.088289,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.50_76.25,18.5,76.25,0.040335,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.75_75.50,18.75,75.5,0.007692,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.75_75.75,18.75,75.75,0.017195,area_weighted_grid_cells
+76128533B20474666262371,Osmanabad,Maharashtra,18.75_76.00,18.75,76.0,0.002619,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,19.25_72.75,19.25,72.75,0.011045,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,19.25_73.00,19.25,73.0,0.011907,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,19.50_72.75,19.5,72.75,0.074173,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,19.50_73.00,19.5,73.0,0.108788,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,19.50_73.25,19.5,73.25,0.021374,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,19.75_72.75,19.75,72.75,0.100589,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,19.75_73.00,19.75,73.0,0.135721,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,19.75_73.25,19.75,73.25,0.124287,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,19.75_73.50,19.75,73.5,0.03434,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,20.00_72.75,20.0,72.75,0.094841,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,20.00_73.00,20.0,73.0,0.125546,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,20.00_73.25,20.0,73.25,0.107076,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,20.00_73.50,20.0,73.5,0.01825,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,20.25_72.75,20.25,72.75,0.012005,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,20.25_73.00,20.25,73.0,0.019703,area_weighted_grid_cells
+76128533B37148244536449,Palghar,Maharashtra,20.25_73.25,20.25,73.25,0.000354,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,18.75_76.50,18.75,76.5,0.000189,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,18.75_76.75,18.75,76.75,0.037116,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,18.75_77.00,18.75,77.0,0.011103,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.00_76.25,19.0,76.25,0.001468,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.00_76.50,19.0,76.5,0.063341,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.00_76.75,19.0,76.75,0.114154,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.00_77.00,19.0,77.0,0.075849,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.00_77.25,19.0,77.25,0.003513,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.25_76.25,19.25,76.25,0.035116,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.25_76.50,19.25,76.5,0.113767,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.25_76.75,19.25,76.75,0.113903,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.25_77.00,19.25,77.0,0.081877,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.25_77.25,19.25,77.25,0.012666,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.50_76.25,19.5,76.25,0.012979,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.50_76.50,19.5,76.5,0.102356,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.50_76.75,19.5,76.75,0.112797,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.50_77.00,19.5,77.0,0.011098,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.75_76.50,19.75,76.5,0.050356,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.75_76.75,19.75,76.75,0.045584,area_weighted_grid_cells
+76128533B27609096170969,Parbhani,Maharashtra,19.75_77.00,19.75,77.0,0.000768,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.00_73.50,18.0,73.5,0.000781,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.00_73.75,18.0,73.75,0.01636,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.00_74.00,18.0,74.0,0.000197,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.00_74.25,18.0,74.25,0.005639,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.00_74.50,18.0,74.5,0.012238,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.00_74.75,18.0,74.75,0.019057,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.00_75.00,18.0,75.0,0.032202,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.00_75.25,18.0,75.25,0.000945,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.25_73.50,18.25,73.5,0.019894,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.25_73.75,18.25,73.75,0.046079,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.25_74.00,18.25,74.0,0.042438,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.25_74.25,18.25,74.25,0.046807,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.25_74.50,18.25,74.5,0.046814,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.25_74.75,18.25,74.75,0.041358,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.25_75.00,18.25,75.0,0.019148,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.50_73.25,18.5,73.25,0.002834,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.50_73.50,18.5,73.5,0.043676,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.50_73.75,18.5,73.75,0.046708,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.50_74.00,18.5,74.0,0.046708,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.50_74.25,18.5,74.25,0.046708,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.50_74.50,18.5,74.5,0.038938,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.50_74.75,18.5,74.75,0.009256,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.75_73.25,18.75,73.25,0.001495,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.75_73.50,18.75,73.5,0.044788,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.75_73.75,18.75,73.75,0.046604,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.75_74.00,18.75,74.0,0.046604,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.75_74.25,18.75,74.25,0.045028,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,18.75_74.50,18.75,74.5,0.01076,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,19.00_73.50,19.0,73.5,0.023282,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,19.00_73.75,19.0,73.75,0.046501,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,19.00_74.00,19.0,74.0,0.046501,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,19.00_74.25,19.0,74.25,0.019325,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,19.25_73.50,19.25,73.5,0.004054,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,19.25_73.75,19.25,73.75,0.035728,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,19.25_74.00,19.25,74.0,0.034012,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,19.25_74.25,19.25,74.25,0.009938,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,19.50_73.75,19.5,73.75,0.000583,area_weighted_grid_cells
+76128533B71380851181380,Pune,Maharashtra,19.50_74.00,19.5,74.0,9e-06,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,17.75_73.50,17.75,73.5,0.002037,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.00_73.00,18.0,73.0,0.028881,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.00_73.25,18.0,73.25,0.037522,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.00_73.50,18.0,73.5,0.094588,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.00_73.75,18.0,73.75,0.002679,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.25_73.00,18.25,73.0,0.069634,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.25_73.25,18.25,73.25,0.105478,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.25_73.50,18.25,73.5,0.06063,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.25_73.75,18.25,73.75,0.001668,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.50_73.00,18.5,73.0,0.091565,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.50_73.25,18.5,73.25,0.098856,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.50_73.50,18.5,73.5,0.006833,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.75_73.00,18.75,73.0,0.094668,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.75_73.25,18.75,73.25,0.101638,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,18.75_73.50,18.75,73.5,0.004002,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,19.00_73.00,19.0,73.0,0.049966,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,19.00_73.25,19.0,73.25,0.09533,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,19.00_73.50,19.0,73.5,0.052254,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,19.25_73.25,19.25,73.25,0.000261,area_weighted_grid_cells
+76128533B99895802074414,Raigarh,Maharashtra,19.25_73.50,19.25,73.5,0.001512,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,16.50_73.50,16.5,73.5,0.037361,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,16.50_73.75,16.5,73.75,0.005482,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,16.75_73.25,16.75,73.25,0.02296,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,16.75_73.50,16.75,73.5,0.089321,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,16.75_73.75,16.75,73.75,0.060932,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.00_73.25,17.0,73.25,0.033088,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.00_73.50,17.0,73.5,0.089112,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.00_73.75,17.0,73.75,0.060332,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.25_73.25,17.25,73.25,0.049015,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.25_73.50,17.25,73.5,0.088905,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.25_73.75,17.25,73.75,0.029077,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.50_73.25,17.5,73.25,0.072469,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.50_73.50,17.5,73.5,0.088699,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.50_73.75,17.5,73.75,0.03006,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.75_73.25,17.75,73.25,0.087847,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.75_73.50,17.75,73.5,0.077449,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,17.75_73.75,17.75,73.75,0.00723,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,18.00_73.00,18.0,73.0,0.011955,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,18.00_73.25,18.0,73.25,0.057045,area_weighted_grid_cells
+76128533B8575303957680,Ratnagiri,Maharashtra,18.00_73.50,18.0,73.5,0.001662,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,16.75_74.25,16.75,74.25,0.000441,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,16.75_74.50,16.75,74.5,0.012501,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,16.75_74.75,16.75,74.75,0.044347,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,16.75_75.00,16.75,75.0,0.00545,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,16.75_75.25,16.75,75.25,0.002975,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.00_74.00,17.0,74.0,0.040908,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.00_74.25,17.0,74.25,0.080676,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.00_74.50,17.0,74.5,0.086889,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.00_74.75,17.0,74.75,0.087,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.00_75.00,17.0,75.0,0.071878,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.00_75.25,17.0,75.25,0.076167,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.00_75.50,17.0,75.5,0.051788,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.00_75.75,17.0,75.75,0.009942,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.25_73.75,17.25,73.75,0.007056,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.25_74.00,17.25,74.0,0.002993,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.25_74.25,17.25,74.25,0.038324,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.25_74.50,17.25,74.5,0.086797,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.25_74.75,17.25,74.75,0.086579,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.25_75.00,17.25,75.0,0.044458,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.25_75.25,17.25,75.25,0.033608,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.25_75.50,17.25,75.5,0.045677,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.25_75.75,17.25,75.75,0.005219,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.50_74.25,17.5,74.25,0.005823,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.50_74.50,17.5,74.5,0.010308,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.50_74.75,17.5,74.75,0.025807,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.50_75.00,17.5,75.0,0.036374,area_weighted_grid_cells
+76128533B9892158671522,Sangli,Maharashtra,17.75_75.00,17.75,75.0,1.4e-05,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.00_74.00,17.0,74.0,0.002956,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.00_74.25,17.0,74.25,0.000127,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.25_73.75,17.25,73.75,0.03398,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.25_74.00,17.25,74.0,0.067059,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.25_74.25,17.25,74.25,0.038818,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.50_73.75,17.5,73.75,0.045849,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.50_74.00,17.5,74.0,0.069326,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.50_74.25,17.5,74.25,0.064664,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.50_74.50,17.5,74.5,0.061074,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.50_74.75,17.5,74.75,0.048666,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.50_75.00,17.5,75.0,0.00071,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.75_73.50,17.75,73.5,0.007221,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.75_73.75,17.75,73.75,0.063516,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.75_74.00,17.75,74.0,0.069167,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.75_74.25,17.75,74.25,0.069167,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.75_74.50,17.75,74.5,0.068953,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.75_74.75,17.75,74.75,0.043808,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,17.75_75.00,17.75,75.0,0.001397,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,18.00_73.50,18.0,73.5,0.004709,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,18.00_73.75,18.0,73.75,0.043261,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,18.00_74.00,18.0,74.0,0.068719,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,18.00_74.25,18.0,74.25,0.060882,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,18.00_74.50,18.0,74.5,0.05101,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,18.00_74.75,18.0,74.75,0.008515,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,18.25_74.00,18.25,74.0,0.006435,area_weighted_grid_cells
+76128533B93152786731267,Satara,Maharashtra,18.25_74.25,18.25,74.25,1e-05,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,15.50_74.00,15.5,74.0,0.002012,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,15.75_73.75,15.75,73.75,0.071891,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,15.75_74.00,15.75,74.0,0.111184,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,15.75_74.25,15.75,74.25,0.010947,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,16.00_73.50,16.0,73.5,0.070825,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,16.00_73.75,16.0,73.75,0.143997,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,16.00_74.00,16.0,74.0,0.093865,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,16.25_73.50,16.25,73.5,0.121219,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,16.25_73.75,16.25,73.75,0.140816,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,16.25_74.00,16.25,74.0,0.01763,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,16.50_73.50,16.5,73.5,0.084372,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,16.50_73.75,16.5,73.75,0.124219,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,16.50_74.00,16.5,74.0,0.001012,area_weighted_grid_cells
+76128533B39238815774480,Sindhudurg,Maharashtra,16.75_73.75,16.75,73.75,0.006011,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.25_74.75,17.25,74.75,0.000125,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.25_75.00,17.25,75.0,0.024199,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.25_75.25,17.25,75.25,0.030346,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.25_75.50,17.25,75.5,0.022059,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.25_75.75,17.25,75.75,1.6e-05,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.25_76.00,17.25,76.0,0.005498,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.25_76.25,17.25,76.25,0.005648,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.25_76.50,17.25,76.5,0.001203,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.50_75.00,17.5,75.0,0.027981,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.50_75.25,17.5,75.25,0.049496,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.50_75.50,17.5,75.5,0.048425,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.50_75.75,17.5,75.75,0.040675,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.50_76.00,17.5,76.0,0.048886,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.50_76.25,17.5,76.25,0.045417,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.50_76.50,17.5,76.5,0.000744,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.75_74.50,17.75,74.5,0.000153,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.75_74.75,17.75,74.75,0.018092,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.75_75.00,17.75,75.0,0.048343,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.75_75.25,17.75,75.25,0.049382,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.75_75.50,17.75,75.5,0.049382,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.75_75.75,17.75,75.75,0.049131,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.75_76.00,17.75,76.0,0.035777,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.75_76.25,17.75,76.25,0.016475,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,17.75_76.50,17.75,76.5,0.001355,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.00_74.75,18.0,74.75,0.02312,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.00_75.00,18.0,75.0,0.015524,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.00_75.25,18.0,75.25,0.048209,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.00_75.50,18.0,75.5,0.04927,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.00_75.75,18.0,75.75,0.046183,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.00_76.00,18.0,76.0,0.01255,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.25_74.75,18.25,74.75,0.003859,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.25_75.00,18.25,75.0,0.028472,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.25_75.25,18.25,75.25,0.048998,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.25_75.50,18.25,75.5,0.017386,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.25_75.75,18.25,75.75,0.04475,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.25_76.00,18.25,76.0,0.01089,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.50_75.00,18.5,75.0,0.0073,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.50_75.25,18.5,75.25,0.021508,area_weighted_grid_cells
+76128533B62490300334729,Solapur,Maharashtra,18.50_75.75,18.5,75.75,0.003173,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.00_73.00,19.0,73.0,0.024326,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.00_73.25,19.0,73.25,0.015844,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.00_73.50,19.0,73.5,2.8e-05,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.25_72.75,19.25,72.75,0.013022,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.25_73.00,19.25,73.0,0.132645,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.25_73.25,19.25,73.25,0.174972,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.25_73.50,19.25,73.5,0.157693,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.25_73.75,19.25,73.75,0.039231,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.50_73.00,19.5,73.0,0.035037,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.50_73.25,19.5,73.25,0.147522,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.50_73.50,19.5,73.5,0.170811,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.50_73.75,19.5,73.75,0.040073,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.75_73.25,19.75,73.25,0.014728,area_weighted_grid_cells
+76128533B74859418903113,Thane,Maharashtra,19.75_73.50,19.75,73.5,0.034069,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.25_78.75,20.25,78.75,0.016736,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.50_78.25,20.5,78.25,0.015663,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.50_78.50,20.5,78.5,0.062217,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.50_78.75,20.5,78.75,0.106551,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.50_79.00,20.5,79.0,0.079578,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.50_79.25,20.5,79.25,0.019145,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.75_78.25,20.75,78.25,0.039709,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.75_78.50,20.75,78.5,0.114173,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.75_78.75,20.75,78.75,0.113412,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.75_79.00,20.75,79.0,0.060707,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,20.75_79.25,20.75,79.25,0.003155,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,21.00_78.25,21.0,78.25,0.096282,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,21.00_78.50,21.0,78.5,0.110645,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,21.00_78.75,21.0,78.75,0.036372,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,21.25_78.00,21.25,78.0,0.016366,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,21.25_78.25,21.25,78.25,0.082525,area_weighted_grid_cells
+76128533B37486272752374,Wardha,Maharashtra,21.25_78.50,21.25,78.5,0.026766,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,19.75_76.75,19.75,76.75,0.002254,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.00_76.50,20.0,76.5,0.000846,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.00_76.75,20.0,76.75,0.10981,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.00_77.00,20.0,77.0,0.079635,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.00_77.25,20.0,77.25,0.088247,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.00_77.50,20.0,77.5,0.031239,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.00_77.75,20.0,77.75,0.00566,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.25_76.75,20.25,76.75,0.033433,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.25_77.00,20.25,77.0,0.133469,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.25_77.25,20.25,77.25,0.140163,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.25_77.50,20.25,77.5,0.130549,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.25_77.75,20.25,77.75,0.012092,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.50_77.00,20.5,77.0,0.01635,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.50_77.25,20.5,77.25,0.038982,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.50_77.50,20.5,77.5,0.126584,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.50_77.75,20.5,77.75,0.011398,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.75_77.50,20.75,77.5,0.034826,area_weighted_grid_cells
+76128533B59866172845044,Washim,Maharashtra,20.75_77.75,20.75,77.75,0.004462,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.50_77.75,19.5,77.75,0.027381,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.50_78.00,19.5,78.0,0.028202,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.50_78.25,19.5,78.25,0.003956,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.75_77.25,19.75,77.25,0.00096,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.75_77.50,19.75,77.5,0.039728,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.75_77.75,19.75,77.75,0.052632,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.75_78.00,19.75,78.0,0.015976,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.75_78.25,19.75,78.25,0.001921,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.75_78.50,19.75,78.5,0.011226,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.75_78.75,19.75,78.75,0.020056,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.75_79.00,19.75,79.0,0.017047,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,19.75_79.25,19.75,79.25,0.000145,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.00_77.25,20.0,77.25,0.007708,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.00_77.50,20.0,77.5,0.041635,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.00_77.75,20.0,77.75,0.051385,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.00_78.00,20.0,78.0,0.047277,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.00_78.25,20.0,78.25,0.047366,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.00_78.50,20.0,78.5,0.053469,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.00_78.75,20.0,78.75,0.053543,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.00_79.00,20.0,79.0,0.044856,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.00_79.25,20.0,79.25,0.000468,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.25_77.50,20.25,77.5,0.003665,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.25_77.75,20.25,77.75,0.048819,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.25_78.00,20.25,78.0,0.053428,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.25_78.25,20.25,78.25,0.053428,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.25_78.50,20.25,78.5,0.053428,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.25_78.75,20.25,78.75,0.039679,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.25_79.00,20.25,79.0,0.008651,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.50_77.50,20.5,77.5,0.002367,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.50_77.75,20.5,77.75,0.037968,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.50_78.00,20.5,78.0,0.050236,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.50_78.25,20.5,78.25,0.046016,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.50_78.50,20.5,78.5,0.024323,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.50_78.75,20.5,78.75,0.001892,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.75_78.00,20.75,78.0,0.003144,area_weighted_grid_cells
+76128533B61814103412294,Yavatmal,Maharashtra,20.75_78.25,20.75,78.25,0.006019,area_weighted_grid_cells
+76128533B67639510673366,East District,Sikkim,27.25_88.50,27.25,88.5,0.342484,area_weighted_grid_cells
+76128533B67639510673366,East District,Sikkim,27.25_88.75,27.25,88.75,0.546766,area_weighted_grid_cells
+76128533B67639510673366,East District,Sikkim,27.50_88.50,27.5,88.5,0.029253,area_weighted_grid_cells
+76128533B67639510673366,East District,Sikkim,27.50_88.75,27.5,88.75,0.081497,area_weighted_grid_cells
+76128533B65820903826030,North District,Sikkim,27.50_88.25,27.5,88.25,0.046463,area_weighted_grid_cells
+76128533B65820903826030,North District,Sikkim,27.50_88.50,27.5,88.5,0.139409,area_weighted_grid_cells
+76128533B65820903826030,North District,Sikkim,27.50_88.75,27.5,88.75,0.096106,area_weighted_grid_cells
+76128533B65820903826030,North District,Sikkim,27.75_88.25,27.75,88.25,0.134817,area_weighted_grid_cells
+76128533B65820903826030,North District,Sikkim,27.75_88.50,27.75,88.5,0.16052,area_weighted_grid_cells
+76128533B65820903826030,North District,Sikkim,27.75_88.75,27.75,88.75,0.148832,area_weighted_grid_cells
+76128533B65820903826030,North District,Sikkim,28.00_88.25,28.0,88.25,0.055973,area_weighted_grid_cells
+76128533B65820903826030,North District,Sikkim,28.00_88.50,28.0,88.5,0.105019,area_weighted_grid_cells
+76128533B65820903826030,North District,Sikkim,28.00_88.75,28.0,88.75,0.112861,area_weighted_grid_cells
+76128533B10270619600482,South District,Sikkim,27.00_88.25,27.0,88.25,0.016431,polygon_cell_overlap_no_center
+76128533B10270619600482,South District,Sikkim,27.00_88.50,27.0,88.5,0.053558,polygon_cell_overlap_no_center
+76128533B10270619600482,South District,Sikkim,27.25_88.25,27.25,88.25,0.259349,polygon_cell_overlap_no_center
+76128533B10270619600482,South District,Sikkim,27.25_88.50,27.25,88.5,0.438705,polygon_cell_overlap_no_center
+76128533B10270619600482,South District,Sikkim,27.50_88.25,27.5,88.25,0.140343,polygon_cell_overlap_no_center
+76128533B10270619600482,South District,Sikkim,27.50_88.50,27.5,88.5,0.091614,polygon_cell_overlap_no_center
+76128533B30151252629779,West District,Sikkim,27.00_88.25,27.0,88.25,0.004844,area_weighted_grid_cells
+76128533B30151252629779,West District,Sikkim,27.25_88.00,27.25,88.0,0.170843,area_weighted_grid_cells
+76128533B30151252629779,West District,Sikkim,27.25_88.25,27.25,88.25,0.460862,area_weighted_grid_cells
+76128533B30151252629779,West District,Sikkim,27.50_88.25,27.5,88.25,0.363451,area_weighted_grid_cells
+76128533B16889790752134,Ariyalur,Tamil Nadu,11.00_79.00,11.0,79.0,0.158696,area_weighted_grid_cells
+76128533B16889790752134,Ariyalur,Tamil Nadu,11.00_79.25,11.0,79.25,0.223173,area_weighted_grid_cells
+76128533B16889790752134,Ariyalur,Tamil Nadu,11.00_79.50,11.0,79.5,0.017686,area_weighted_grid_cells
+76128533B16889790752134,Ariyalur,Tamil Nadu,11.25_79.00,11.25,79.0,0.034007,area_weighted_grid_cells
+76128533B16889790752134,Ariyalur,Tamil Nadu,11.25_79.25,11.25,79.25,0.378714,area_weighted_grid_cells
+76128533B16889790752134,Ariyalur,Tamil Nadu,11.25_79.50,11.25,79.5,0.156164,area_weighted_grid_cells
+76128533B16889790752134,Ariyalur,Tamil Nadu,11.50_79.25,11.5,79.25,0.028281,area_weighted_grid_cells
+76128533B16889790752134,Ariyalur,Tamil Nadu,11.50_79.50,11.5,79.5,0.003279,area_weighted_grid_cells
+76128533B88669134807148,Chengalputtu,Tamil Nadu,12.50_79.75,12.5,79.75,0.064664,area_weighted_grid_cells
+76128533B88669134807148,Chengalputtu,Tamil Nadu,12.50_80.00,12.5,80.0,2.8e-05,area_weighted_grid_cells
+76128533B88669134807148,Chengalputtu,Tamil Nadu,12.75_79.50,12.75,79.5,0.015928,area_weighted_grid_cells
+76128533B88669134807148,Chengalputtu,Tamil Nadu,12.75_79.75,12.75,79.75,0.34194,area_weighted_grid_cells
+76128533B88669134807148,Chengalputtu,Tamil Nadu,12.75_80.00,12.75,80.0,0.13692,area_weighted_grid_cells
+76128533B88669134807148,Chengalputtu,Tamil Nadu,13.00_79.50,13.0,79.5,0.01352,area_weighted_grid_cells
+76128533B88669134807148,Chengalputtu,Tamil Nadu,13.00_79.75,13.0,79.75,0.170584,area_weighted_grid_cells
+76128533B88669134807148,Chengalputtu,Tamil Nadu,13.00_80.00,13.0,80.0,0.238141,area_weighted_grid_cells
+76128533B88669134807148,Chengalputtu,Tamil Nadu,13.00_80.25,13.0,80.25,0.018276,area_weighted_grid_cells
+76128533B89024397489955,Chennai,Tamil Nadu,13.00_80.25,13.0,80.25,0.921575,area_weighted_grid_cells
+76128533B89024397489955,Chennai,Tamil Nadu,13.25_80.25,13.25,80.25,0.078425,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,10.25_76.75,10.25,76.75,0.007267,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,10.25_77.00,10.25,77.0,0.069354,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,10.50_76.75,10.5,76.75,0.027104,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,10.50_77.00,10.5,77.0,0.132678,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,10.50_77.25,10.5,77.25,0.004626,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,10.75_76.75,10.75,76.75,0.006135,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,10.75_77.00,10.75,77.0,0.153651,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,10.75_77.25,10.75,77.25,0.044041,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,11.00_76.75,11.0,76.75,0.099727,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,11.00_77.00,11.0,77.0,0.160654,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,11.00_77.25,11.0,77.25,0.044636,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,11.25_76.75,11.25,76.75,0.064246,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,11.25_77.00,11.25,77.0,0.156944,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,11.25_77.25,11.25,77.25,0.023581,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,11.50_77.00,11.5,77.0,0.00533,area_weighted_grid_cells
+76128533B4753404177348,Coimbatore,Tamil Nadu,11.50_77.25,11.5,77.25,2.7e-05,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.25_79.25,11.25,79.25,4e-05,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.25_79.50,11.25,79.5,0.083764,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.25_79.75,11.25,79.75,0.026864,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.50_79.00,11.5,79.0,0.124205,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.50_79.25,11.5,79.25,0.180375,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.50_79.50,11.5,79.5,0.20273,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.50_79.75,11.5,79.75,0.128161,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.75_79.00,11.75,79.0,8e-06,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.75_79.25,11.75,79.25,0.012225,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.75_79.50,11.75,79.5,0.138434,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,11.75_79.75,11.75,79.75,0.100801,area_weighted_grid_cells
+76128533B61321395333865,Cuddalore,Tamil Nadu,12.00_79.75,12.0,79.75,0.002394,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,11.75_78.25,11.75,78.25,0.006547,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,11.75_78.50,11.75,78.5,0.029986,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,11.75_78.75,11.75,78.75,0.000224,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.00_77.75,12.0,77.75,0.08602,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.00_78.00,12.0,78.0,0.135393,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.00_78.25,12.0,78.25,0.118502,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.00_78.50,12.0,78.5,0.161799,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.00_78.75,12.0,78.75,0.05422,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.25_77.75,12.25,77.75,0.027475,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.25_78.00,12.25,78.0,0.15849,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.25_78.25,12.25,78.25,0.115493,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.25_78.50,12.25,78.5,0.034518,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.25_78.75,12.25,78.75,0.002688,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.50_78.00,12.5,78.0,0.065155,area_weighted_grid_cells
+76128533B4743808419896,Dharmapuri,Tamil Nadu,12.50_78.25,12.5,78.25,0.003491,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.00_77.25,10.0,77.25,0.00017,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.00_77.75,10.0,77.75,0.024367,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.00_78.00,10.0,78.0,0.006622,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.00_78.25,10.0,78.25,0.008749,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.25_77.25,10.25,77.25,0.031808,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.25_77.50,10.25,77.5,0.104243,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.25_77.75,10.25,77.75,0.11178,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.25_78.00,10.25,78.0,0.109902,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.25_78.25,10.25,78.25,0.089267,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.50_77.25,10.5,77.25,0.008388,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.50_77.50,10.5,77.5,0.119,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.50_77.75,10.5,77.75,0.124501,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.50_78.00,10.5,78.0,0.124501,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.50_78.25,10.5,78.25,0.046101,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.75_77.50,10.75,77.5,0.008798,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.75_77.75,10.75,77.75,0.022386,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.75_78.00,10.75,78.0,0.046351,area_weighted_grid_cells
+76128533B28879432621383,Dindigul,Tamil Nadu,10.75_78.25,10.75,78.25,0.013067,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.00_77.50,11.0,77.5,0.004234,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.00_77.75,11.0,77.75,0.025706,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.00_78.00,11.0,78.0,0.005492,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.25_77.00,11.25,77.0,0.000205,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.25_77.25,11.25,77.25,0.030498,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.25_77.50,11.25,77.5,0.086779,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.25_77.75,11.25,77.75,0.104835,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.25_78.00,11.25,78.0,0.00084,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.50_76.75,11.5,76.75,0.001985,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.50_77.00,11.5,77.0,0.078964,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.50_77.25,11.5,77.25,0.131192,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.50_77.50,11.5,77.5,0.131214,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.50_77.75,11.5,77.75,0.048532,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.75_76.75,11.75,76.75,0.004825,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.75_77.00,11.75,77.0,0.078837,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.75_77.25,11.75,77.25,0.085685,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.75_77.50,11.75,77.5,0.114164,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,11.75_77.75,11.75,77.75,0.03857,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,12.00_77.50,12.0,77.5,0.018595,area_weighted_grid_cells
+76128533B15337568968545,Erode,Tamil Nadu,12.00_77.75,12.0,77.75,0.008851,area_weighted_grid_cells
+76128533B19545859035458,Kallakurichi,Tamil Nadu,11.50_78.75,11.5,78.75,0.02412,area_weighted_grid_cells
+76128533B19545859035458,Kallakurichi,Tamil Nadu,11.50_79.00,11.5,79.0,0.049218,area_weighted_grid_cells
+76128533B19545859035458,Kallakurichi,Tamil Nadu,11.50_79.25,11.5,79.25,0.009245,area_weighted_grid_cells
+76128533B19545859035458,Kallakurichi,Tamil Nadu,11.75_78.75,11.75,78.75,0.171055,area_weighted_grid_cells
+76128533B19545859035458,Kallakurichi,Tamil Nadu,11.75_79.00,11.75,79.0,0.233026,area_weighted_grid_cells
+76128533B19545859035458,Kallakurichi,Tamil Nadu,11.75_79.25,11.75,79.25,0.199152,area_weighted_grid_cells
+76128533B19545859035458,Kallakurichi,Tamil Nadu,11.75_79.50,11.75,79.5,0.032842,area_weighted_grid_cells
+76128533B19545859035458,Kallakurichi,Tamil Nadu,12.00_78.75,12.0,78.75,0.083851,area_weighted_grid_cells
+76128533B19545859035458,Kallakurichi,Tamil Nadu,12.00_79.00,12.0,79.0,0.146845,area_weighted_grid_cells
+76128533B19545859035458,Kallakurichi,Tamil Nadu,12.00_79.25,12.0,79.25,0.050646,area_weighted_grid_cells
+76128533B83644689337946,Kancheepuram,Tamil Nadu,12.25_79.75,12.25,79.75,0.058367,area_weighted_grid_cells
+76128533B83644689337946,Kancheepuram,Tamil Nadu,12.25_80.00,12.25,80.0,0.103477,area_weighted_grid_cells
+76128533B83644689337946,Kancheepuram,Tamil Nadu,12.50_79.75,12.5,79.75,0.139374,area_weighted_grid_cells
+76128533B83644689337946,Kancheepuram,Tamil Nadu,12.50_80.00,12.5,80.0,0.28359,area_weighted_grid_cells
+76128533B83644689337946,Kancheepuram,Tamil Nadu,12.75_79.75,12.75,79.75,8.5e-05,area_weighted_grid_cells
+76128533B83644689337946,Kancheepuram,Tamil Nadu,12.75_80.00,12.75,80.0,0.195475,area_weighted_grid_cells
+76128533B83644689337946,Kancheepuram,Tamil Nadu,12.75_80.25,12.75,80.25,0.128246,area_weighted_grid_cells
+76128533B83644689337946,Kancheepuram,Tamil Nadu,13.00_80.00,13.0,80.0,0.018366,area_weighted_grid_cells
+76128533B83644689337946,Kancheepuram,Tamil Nadu,13.00_80.25,13.0,80.25,0.07302,area_weighted_grid_cells
+76128533B53796141759805,Kanniyakumari,Tamil Nadu,8.25_77.25,8.25,77.25,0.349551,area_weighted_grid_cells
+76128533B53796141759805,Kanniyakumari,Tamil Nadu,8.25_77.50,8.25,77.5,0.344798,area_weighted_grid_cells
+76128533B53796141759805,Kanniyakumari,Tamil Nadu,8.50_77.25,8.5,77.25,0.206309,area_weighted_grid_cells
+76128533B53796141759805,Kanniyakumari,Tamil Nadu,8.50_77.50,8.5,77.5,0.099342,area_weighted_grid_cells
+76128533B19335918192159,Karur,Tamil Nadu,10.50_78.25,10.5,78.25,0.032528,area_weighted_grid_cells
+76128533B19335918192159,Karur,Tamil Nadu,10.75_77.75,10.75,77.75,0.051582,area_weighted_grid_cells
+76128533B19335918192159,Karur,Tamil Nadu,10.75_78.00,10.75,78.0,0.162596,area_weighted_grid_cells
+76128533B19335918192159,Karur,Tamil Nadu,10.75_78.25,10.75,78.25,0.194723,area_weighted_grid_cells
+76128533B19335918192159,Karur,Tamil Nadu,10.75_78.50,10.75,78.5,0.139277,area_weighted_grid_cells
+76128533B19335918192159,Karur,Tamil Nadu,11.00_77.75,11.0,77.75,0.075526,area_weighted_grid_cells
+76128533B19335918192159,Karur,Tamil Nadu,11.00_78.00,11.0,78.0,0.20273,area_weighted_grid_cells
+76128533B19335918192159,Karur,Tamil Nadu,11.00_78.25,11.0,78.25,0.107726,area_weighted_grid_cells
+76128533B19335918192159,Karur,Tamil Nadu,11.00_78.50,11.0,78.5,0.03331,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.25_77.50,12.25,77.5,0.038652,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.25_77.75,12.25,77.75,0.105018,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.25_78.00,12.25,78.0,0.003136,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.25_78.25,12.25,78.25,0.043186,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.25_78.50,12.25,78.5,0.113212,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.25_78.75,12.25,78.75,0.006337,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.50_77.50,12.5,77.5,0.012174,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.50_77.75,12.5,77.75,0.148505,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.50_78.00,12.5,78.0,0.089411,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.50_78.25,12.5,78.25,0.146912,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.50_78.50,12.5,78.5,0.037654,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.75_77.50,12.75,77.5,0.002513,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.75_77.75,12.75,77.75,0.070413,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.75_78.00,12.75,78.0,0.129251,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.75_78.25,12.75,78.25,0.052956,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,12.75_78.50,12.75,78.5,8e-06,area_weighted_grid_cells
+76128533B35717069663408,Krishnagiri,Tamil Nadu,13.00_78.00,13.0,78.0,0.000661,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,9.50_77.50,9.5,77.5,0.005343,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,9.50_78.00,9.5,78.0,0.000427,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,9.75_77.50,9.75,77.5,0.024452,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,9.75_77.75,9.75,77.75,0.166957,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,9.75_78.00,9.75,78.0,0.170951,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,9.75_78.25,9.75,78.25,0.015039,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,10.00_77.75,10.0,77.75,0.113526,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,10.00_78.00,10.0,78.0,0.194131,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,10.00_78.25,10.0,78.25,0.179402,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,10.00_78.50,10.0,78.5,0.044655,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,10.25_78.00,10.25,78.0,0.024466,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,10.25_78.25,10.25,78.25,0.043968,area_weighted_grid_cells
+76128533B71824979235503,Madurai,Tamil Nadu,10.25_78.50,10.25,78.5,0.016682,area_weighted_grid_cells
+76128533B63176236753619,Mayiladuthurai,Tamil Nadu,11.00_79.50,11.0,79.5,0.144141,area_weighted_grid_cells
+76128533B63176236753619,Mayiladuthurai,Tamil Nadu,11.00_79.75,11.0,79.75,0.289925,area_weighted_grid_cells
+76128533B63176236753619,Mayiladuthurai,Tamil Nadu,11.25_79.50,11.25,79.5,0.071866,area_weighted_grid_cells
+76128533B63176236753619,Mayiladuthurai,Tamil Nadu,11.25_79.75,11.25,79.75,0.486675,area_weighted_grid_cells
+76128533B63176236753619,Mayiladuthurai,Tamil Nadu,11.50_79.75,11.5,79.75,0.007393,area_weighted_grid_cells
+76128533B88466433485589,Nagapattinam,Tamil Nadu,10.25_79.50,10.25,79.5,0.000614,area_weighted_grid_cells
+76128533B88466433485589,Nagapattinam,Tamil Nadu,10.25_79.75,10.25,79.75,0.169795,area_weighted_grid_cells
+76128533B88466433485589,Nagapattinam,Tamil Nadu,10.50_79.75,10.5,79.75,0.416439,area_weighted_grid_cells
+76128533B88466433485589,Nagapattinam,Tamil Nadu,10.75_79.75,10.75,79.75,0.357949,area_weighted_grid_cells
+76128533B88466433485589,Nagapattinam,Tamil Nadu,11.00_79.75,11.0,79.75,0.055203,area_weighted_grid_cells
+76128533B51372664315362,Namakkal,Tamil Nadu,11.00_78.00,11.0,78.0,0.040834,area_weighted_grid_cells
+76128533B51372664315362,Namakkal,Tamil Nadu,11.00_78.25,11.0,78.25,0.054479,area_weighted_grid_cells
+76128533B51372664315362,Namakkal,Tamil Nadu,11.25_77.75,11.25,77.75,0.044802,area_weighted_grid_cells
+76128533B51372664315362,Namakkal,Tamil Nadu,11.25_78.00,11.25,78.0,0.219967,area_weighted_grid_cells
+76128533B51372664315362,Namakkal,Tamil Nadu,11.25_78.25,11.25,78.25,0.220105,area_weighted_grid_cells
+76128533B51372664315362,Namakkal,Tamil Nadu,11.25_78.50,11.25,78.5,0.045997,area_weighted_grid_cells
+76128533B51372664315362,Namakkal,Tamil Nadu,11.50_77.75,11.5,77.75,0.046479,area_weighted_grid_cells
+76128533B51372664315362,Namakkal,Tamil Nadu,11.50_78.00,11.5,78.0,0.106871,area_weighted_grid_cells
+76128533B51372664315362,Namakkal,Tamil Nadu,11.50_78.25,11.5,78.25,0.160602,area_weighted_grid_cells
+76128533B51372664315362,Namakkal,Tamil Nadu,11.50_78.50,11.5,78.5,0.059863,area_weighted_grid_cells
+76128533B51799781997546,Perambalur,Tamil Nadu,11.00_78.75,11.0,78.75,0.033882,area_weighted_grid_cells
+76128533B51799781997546,Perambalur,Tamil Nadu,11.00_79.00,11.0,79.0,0.05119,area_weighted_grid_cells
+76128533B51799781997546,Perambalur,Tamil Nadu,11.25_78.75,11.25,78.75,0.313419,area_weighted_grid_cells
+76128533B51799781997546,Perambalur,Tamil Nadu,11.25_79.00,11.25,79.0,0.395179,area_weighted_grid_cells
+76128533B51799781997546,Perambalur,Tamil Nadu,11.25_79.25,11.25,79.25,0.005538,area_weighted_grid_cells
+76128533B51799781997546,Perambalur,Tamil Nadu,11.50_78.75,11.5,78.75,0.118933,area_weighted_grid_cells
+76128533B51799781997546,Perambalur,Tamil Nadu,11.50_79.00,11.5,79.0,0.080056,area_weighted_grid_cells
+76128533B51799781997546,Perambalur,Tamil Nadu,11.50_79.25,11.5,79.25,0.001802,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,9.75_79.00,9.75,79.0,0.004082,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.00_79.00,10.0,79.0,0.095315,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.00_79.25,10.0,79.25,0.051078,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.25_78.50,10.25,78.5,0.042982,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.25_78.75,10.25,78.75,0.127858,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.25_79.00,10.25,79.0,0.158685,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.25_79.25,10.25,79.25,0.019072,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.50_78.50,10.5,78.5,0.072277,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.50_78.75,10.5,78.75,0.16133,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.50_79.00,10.5,79.0,0.161173,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.50_79.25,10.5,79.25,0.020709,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.75_78.50,10.75,78.5,0.013203,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.75_78.75,10.75,78.75,0.041356,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.75_79.00,10.75,79.0,0.030737,area_weighted_grid_cells
+76128533B64003397477352,Pudukkottai,Tamil Nadu,10.75_79.25,10.75,79.25,0.000141,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,9.00_78.25,9.0,78.25,0.001618,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,9.25_78.25,9.25,78.25,0.047782,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,9.25_78.50,9.25,78.5,0.195832,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,9.25_78.75,9.25,78.75,0.131039,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,9.25_79.00,9.25,79.0,0.065981,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,9.50_78.25,9.5,78.25,0.042431,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,9.50_78.50,9.5,78.5,0.169893,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,9.50_78.75,9.5,78.75,0.169707,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,9.75_78.75,9.75,78.75,0.037738,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,9.75_79.00,9.75,79.0,0.119071,area_weighted_grid_cells
+76128533B1629699732681,Ramanathapuram,Tamil Nadu,10.00_79.00,10.0,79.0,0.018909,area_weighted_grid_cells
+76128533B22687502928564,Ranipet,Tamil Nadu,12.75_79.25,12.75,79.25,0.127163,area_weighted_grid_cells
+76128533B22687502928564,Ranipet,Tamil Nadu,12.75_79.50,12.75,79.5,0.124326,area_weighted_grid_cells
+76128533B22687502928564,Ranipet,Tamil Nadu,13.00_79.25,13.0,79.25,0.213885,area_weighted_grid_cells
+76128533B22687502928564,Ranipet,Tamil Nadu,13.00_79.50,13.0,79.5,0.351837,area_weighted_grid_cells
+76128533B22687502928564,Ranipet,Tamil Nadu,13.00_79.75,13.0,79.75,0.12677,area_weighted_grid_cells
+76128533B22687502928564,Ranipet,Tamil Nadu,13.25_79.25,13.25,79.25,0.00782,area_weighted_grid_cells
+76128533B22687502928564,Ranipet,Tamil Nadu,13.25_79.50,13.25,79.5,0.014035,area_weighted_grid_cells
+76128533B22687502928564,Ranipet,Tamil Nadu,13.25_79.75,13.25,79.75,0.034165,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.25_78.50,11.25,78.5,0.008429,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.25_78.75,11.25,78.75,0.002368,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.50_77.75,11.5,77.75,0.060244,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.50_78.00,11.5,78.0,0.07441,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.50_78.25,11.5,78.25,0.039263,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.50_78.50,11.5,78.5,0.103291,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.50_78.75,11.5,78.75,0.089753,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.75_77.75,11.75,77.75,0.101508,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.75_78.00,11.75,78.0,0.14393,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.75_78.25,11.75,78.25,0.138355,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.75_78.50,11.75,78.5,0.117517,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,11.75_78.75,11.75,78.75,0.038159,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,12.00_77.75,12.0,77.75,0.019617,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,12.00_78.00,12.0,78.0,0.023855,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,12.00_78.25,12.0,78.25,0.038788,area_weighted_grid_cells
+76128533B52590639744160,Salem,Tamil Nadu,12.00_78.50,12.0,78.5,0.000512,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,9.50_78.50,9.5,78.5,0.021372,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,9.50_78.75,9.5,78.75,0.027422,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,9.75_78.25,9.75,78.25,0.088683,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,9.75_78.50,9.75,78.5,0.176797,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,9.75_78.75,9.75,78.75,0.144711,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,9.75_79.00,9.75,79.0,0.003142,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,10.00_78.25,10.0,78.25,0.009761,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,10.00_78.50,10.0,78.5,0.139139,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,10.00_78.75,10.0,78.75,0.177895,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,10.00_79.00,10.0,79.0,0.056497,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,10.25_78.25,10.25,78.25,0.000704,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,10.25_78.50,10.25,78.5,0.109,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,10.25_78.75,10.25,78.75,0.037195,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,10.25_79.00,10.25,79.0,0.002864,area_weighted_grid_cells
+76128533B89925537847414,Sivaganga,Tamil Nadu,10.50_78.50,10.5,78.5,0.004815,area_weighted_grid_cells
+76128533B27604563137530,Tenkasi,Tamil Nadu,8.75_77.25,8.75,77.25,0.028193,area_weighted_grid_cells
+76128533B27604563137530,Tenkasi,Tamil Nadu,8.75_77.50,8.75,77.5,0.066962,area_weighted_grid_cells
+76128533B27604563137530,Tenkasi,Tamil Nadu,9.00_77.25,9.0,77.25,0.182938,area_weighted_grid_cells
+76128533B27604563137530,Tenkasi,Tamil Nadu,9.00_77.50,9.0,77.5,0.251524,area_weighted_grid_cells
+76128533B27604563137530,Tenkasi,Tamil Nadu,9.00_77.75,9.0,77.75,0.063988,area_weighted_grid_cells
+76128533B27604563137530,Tenkasi,Tamil Nadu,9.25_77.25,9.25,77.25,0.093734,area_weighted_grid_cells
+76128533B27604563137530,Tenkasi,Tamil Nadu,9.25_77.50,9.25,77.5,0.234447,area_weighted_grid_cells
+76128533B27604563137530,Tenkasi,Tamil Nadu,9.25_77.75,9.25,77.75,0.066335,area_weighted_grid_cells
+76128533B27604563137530,Tenkasi,Tamil Nadu,9.50_77.25,9.5,77.25,0.005031,area_weighted_grid_cells
+76128533B27604563137530,Tenkasi,Tamil Nadu,9.50_77.50,9.5,77.5,0.006846,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,10.25_79.00,10.25,79.0,0.00068,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,10.25_79.25,10.25,79.25,0.133292,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,10.25_79.50,10.25,79.5,0.030444,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,10.50_79.00,10.5,79.0,0.000216,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,10.50_79.25,10.5,79.25,0.189143,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,10.50_79.50,10.5,79.5,0.059083,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,10.75_78.75,10.75,78.75,0.006956,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,10.75_79.00,10.75,79.0,0.175618,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,10.75_79.25,10.75,79.25,0.177523,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,10.75_79.50,10.75,79.5,0.001488,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,11.00_79.00,11.0,79.0,0.015468,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,11.00_79.25,11.0,79.25,0.077321,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,11.00_79.50,11.0,79.5,0.115837,area_weighted_grid_cells
+76128533B54279577656282,Thanjavur,Tamil Nadu,11.25_79.50,11.25,79.5,0.016933,area_weighted_grid_cells
+76128533B21812274124310,The Nilgiris,Tamil Nadu,11.25_76.50,11.25,76.5,0.096472,area_weighted_grid_cells
+76128533B21812274124310,The Nilgiris,Tamil Nadu,11.25_76.75,11.25,76.75,0.140638,area_weighted_grid_cells
+76128533B21812274124310,The Nilgiris,Tamil Nadu,11.25_77.00,11.25,77.0,0.005757,area_weighted_grid_cells
+76128533B21812274124310,The Nilgiris,Tamil Nadu,11.50_76.25,11.5,76.25,0.077748,area_weighted_grid_cells
+76128533B21812274124310,The Nilgiris,Tamil Nadu,11.50_76.50,11.5,76.5,0.274529,area_weighted_grid_cells
+76128533B21812274124310,The Nilgiris,Tamil Nadu,11.50_76.75,11.5,76.75,0.284326,area_weighted_grid_cells
+76128533B21812274124310,The Nilgiris,Tamil Nadu,11.50_77.00,11.5,77.0,0.111686,area_weighted_grid_cells
+76128533B21812274124310,The Nilgiris,Tamil Nadu,11.75_76.50,11.75,76.5,0.008843,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,9.50_77.25,9.5,77.25,0.030291,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,9.50_77.50,9.5,77.5,0.038864,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,9.75_77.25,9.75,77.25,0.169365,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,9.75_77.50,9.75,77.5,0.211881,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,9.75_77.75,9.75,77.75,0.000267,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,10.00_77.25,10.0,77.25,0.142401,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,10.00_77.50,10.0,77.5,0.265041,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,10.00_77.75,10.0,77.75,0.066323,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,10.25_77.25,10.25,77.25,0.004284,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,10.25_77.50,10.25,77.5,0.043619,area_weighted_grid_cells
+76128533B79135514077232,Theni,Tamil Nadu,10.25_77.75,10.25,77.75,0.027664,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.00_79.25,13.0,79.25,0.013849,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.00_79.50,13.0,79.5,0.008711,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.00_79.75,13.0,79.75,0.05949,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.00_80.00,13.0,80.0,0.085056,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.00_80.25,13.0,80.25,0.020676,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.25_79.25,13.25,79.25,0.00428,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.25_79.50,13.25,79.5,0.135847,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.25_79.75,13.25,79.75,0.117239,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.25_80.00,13.25,80.0,0.214509,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.25_80.25,13.25,80.25,0.178922,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.50_80.00,13.5,80.0,0.074561,area_weighted_grid_cells
+76128533B45592431373253,Thiruvallur,Tamil Nadu,13.50_80.25,13.5,80.25,0.086859,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,10.25_79.50,10.25,79.5,0.037218,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,10.25_79.75,10.25,79.75,0.023001,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,10.50_79.25,10.5,79.25,0.005712,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,10.50_79.50,10.5,79.5,0.243883,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,10.50_79.75,10.5,79.75,0.060998,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,10.75_79.25,10.75,79.25,0.064418,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,10.75_79.50,10.75,79.5,0.329517,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,10.75_79.75,10.75,79.75,0.077999,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,11.00_79.25,11.0,79.25,0.023577,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,11.00_79.50,11.0,79.5,0.067596,area_weighted_grid_cells
+76128533B45072089356239,Thiruvarur,Tamil Nadu,11.00_79.75,11.0,79.75,0.066082,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,8.25_77.75,8.25,77.75,0.001511,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,8.50_77.75,8.5,77.75,0.032809,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,8.50_78.00,8.5,78.0,0.154021,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,8.75_77.75,8.75,77.75,0.033458,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,8.75_78.00,8.75,78.0,0.166696,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,9.00_77.75,9.0,77.75,0.102948,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,9.00_78.00,9.0,78.0,0.166217,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,9.00_78.25,9.0,78.25,0.096224,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,9.25_77.75,9.25,77.75,0.053759,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,9.25_78.00,9.25,78.0,0.1059,area_weighted_grid_cells
+76128533B31241181851990,Thoothukkudi,Tamil Nadu,9.25_78.25,9.25,78.25,0.086457,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,10.25_78.25,10.25,78.25,0.01142,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,10.25_78.50,10.25,78.5,0.006458,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,10.50_78.25,10.5,78.25,0.085833,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,10.50_78.50,10.5,78.5,0.089043,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,10.75_78.25,10.75,78.25,0.025103,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,10.75_78.50,10.75,78.5,0.064784,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,10.75_78.75,10.75,78.75,0.11937,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,10.75_79.00,10.75,79.0,0.002475,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,11.00_78.25,11.0,78.25,0.057425,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,11.00_78.50,11.0,78.5,0.146529,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,11.00_78.75,11.0,78.75,0.154785,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,11.00_79.00,11.0,79.0,0.067031,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,11.25_78.25,11.25,78.25,0.000847,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,11.25_78.50,11.25,78.5,0.122851,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,11.25_78.75,11.25,78.75,0.043612,area_weighted_grid_cells
+76128533B1645877589145,Tiruchirappalli,Tamil Nadu,11.50_78.50,11.5,78.5,0.002435,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,8.25_77.50,8.25,77.5,0.049706,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,8.25_77.75,8.25,77.75,0.142481,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,8.50_77.25,8.5,77.25,0.025212,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,8.50_77.50,8.5,77.5,0.160456,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,8.50_77.75,8.5,77.75,0.164088,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,8.75_77.25,8.75,77.25,0.102281,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,8.75_77.50,8.75,77.5,0.152385,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,8.75_77.75,8.75,77.75,0.16277,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,9.00_77.25,9.0,77.25,0.001913,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,9.00_77.50,9.0,77.5,0.010496,area_weighted_grid_cells
+76128533B52639434516056,Tirunelveli,Tamil Nadu,9.00_77.75,9.0,77.75,0.028213,area_weighted_grid_cells
+76128533B11403491783632,Tirupathur,Tamil Nadu,12.25_78.50,12.25,78.5,0.013356,area_weighted_grid_cells
+76128533B11403491783632,Tirupathur,Tamil Nadu,12.25_78.75,12.25,78.75,0.057957,area_weighted_grid_cells
+76128533B11403491783632,Tirupathur,Tamil Nadu,12.50_78.50,12.5,78.5,0.290542,area_weighted_grid_cells
+76128533B11403491783632,Tirupathur,Tamil Nadu,12.50_78.75,12.5,78.75,0.271775,area_weighted_grid_cells
+76128533B11403491783632,Tirupathur,Tamil Nadu,12.75_78.50,12.75,78.5,0.100017,area_weighted_grid_cells
+76128533B11403491783632,Tirupathur,Tamil Nadu,12.75_78.75,12.75,78.75,0.240596,area_weighted_grid_cells
+76128533B11403491783632,Tirupathur,Tamil Nadu,12.75_79.00,12.75,79.0,0.015418,area_weighted_grid_cells
+76128533B11403491783632,Tirupathur,Tamil Nadu,13.00_78.75,13.0,78.75,0.002342,area_weighted_grid_cells
+76128533B11403491783632,Tirupathur,Tamil Nadu,13.00_79.00,13.0,79.0,0.007997,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,10.25_77.00,10.25,77.0,0.004956,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,10.25_77.25,10.25,77.25,0.035191,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,10.50_77.00,10.5,77.0,0.02629,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,10.50_77.25,10.5,77.25,0.132454,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,10.50_77.50,10.5,77.5,0.006391,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,10.75_77.25,10.75,77.25,0.10618,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,10.75_77.50,10.75,77.5,0.135842,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,10.75_77.75,10.75,77.75,0.090945,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,10.75_78.00,10.75,78.0,0.000643,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,11.00_77.25,11.0,77.25,0.105316,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,11.00_77.50,11.0,77.5,0.141124,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,11.00_77.75,11.0,77.75,0.074896,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,11.25_77.00,11.25,77.0,9e-06,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,11.25_77.25,11.25,77.25,0.090262,area_weighted_grid_cells
+76128533B57036825942975,Tiruppur,Tamil Nadu,11.25_77.50,11.25,77.5,0.049501,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.00_78.75,12.0,78.75,0.037683,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.00_79.00,12.0,79.0,0.037558,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.00_79.25,12.0,79.25,0.019122,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.25_78.75,12.25,78.75,0.096503,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.25_79.00,12.25,79.0,0.12205,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.25_79.25,12.25,79.25,0.056774,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.25_79.50,12.25,79.5,0.004052,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.25_79.75,12.25,79.75,0.001462,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.50_78.75,12.5,78.75,0.036636,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.50_79.00,12.5,79.0,0.121728,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.50_79.25,12.5,79.25,0.103019,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.50_79.50,12.5,79.5,0.115247,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.50_79.75,12.5,79.75,0.044304,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.75_78.75,12.75,78.75,0.000352,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.75_79.00,12.75,79.0,0.03762,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.75_79.25,12.75,79.25,0.064287,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.75_79.50,12.75,79.5,0.076825,area_weighted_grid_cells
+76128533B89575258858457,Tiruvannamalai,Tamil Nadu,12.75_79.75,12.75,79.75,0.024779,area_weighted_grid_cells
+76128533B89374164863010,Vellore,Tamil Nadu,12.75_78.50,12.75,78.5,0.012351,area_weighted_grid_cells
+76128533B89374164863010,Vellore,Tamil Nadu,12.75_78.75,12.75,78.75,0.131221,area_weighted_grid_cells
+76128533B89374164863010,Vellore,Tamil Nadu,12.75_79.00,12.75,79.0,0.226688,area_weighted_grid_cells
+76128533B89374164863010,Vellore,Tamil Nadu,12.75_79.25,12.75,79.25,0.048095,area_weighted_grid_cells
+76128533B89374164863010,Vellore,Tamil Nadu,13.00_78.50,13.0,78.5,0.000795,area_weighted_grid_cells
+76128533B89374164863010,Vellore,Tamil Nadu,13.00_78.75,13.0,78.75,0.238683,area_weighted_grid_cells
+76128533B89374164863010,Vellore,Tamil Nadu,13.00_79.00,13.0,79.0,0.253425,area_weighted_grid_cells
+76128533B89374164863010,Vellore,Tamil Nadu,13.00_79.25,13.0,79.25,0.088743,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,11.75_79.25,11.75,79.25,0.016199,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,11.75_79.50,11.75,79.5,0.033888,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,11.75_79.75,11.75,79.75,0.010597,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,12.00_79.00,12.0,79.0,0.011644,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,12.00_79.25,12.0,79.25,0.118925,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,12.00_79.50,12.0,79.5,0.188591,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,12.00_79.75,12.0,79.75,0.116898,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,12.25_79.25,12.25,79.25,0.101394,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,12.25_79.50,12.25,79.5,0.183297,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,12.25_79.75,12.25,79.75,0.148962,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,12.25_80.00,12.25,80.0,0.030492,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,12.50_79.25,12.5,79.25,0.029045,area_weighted_grid_cells
+76128533B86430586962522,Viluppuram,Tamil Nadu,12.50_79.50,12.5,79.5,0.010067,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.25_77.50,9.25,77.5,0.020243,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.25_77.75,9.25,77.75,0.075373,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.25_78.00,9.25,78.0,0.064509,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.25_78.25,9.25,78.25,0.043842,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.25_78.50,9.25,78.5,0.000192,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.50_77.25,9.5,77.25,0.003397,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.50_77.50,9.5,77.5,0.137378,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.50_77.75,9.5,77.75,0.177624,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.50_78.00,9.5,78.0,0.17719,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.50_78.25,9.5,78.25,0.140021,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.50_78.50,9.5,78.5,0.005842,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.75_77.50,9.75,77.5,0.014574,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.75_77.75,9.75,77.75,0.033098,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.75_78.00,9.75,78.0,0.029754,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.75_78.25,9.75,78.25,0.075385,area_weighted_grid_cells
+76128533B70974512658911,Virudhunagar,Tamil Nadu,9.75_78.50,9.75,78.5,0.00158,area_weighted_grid_cells
